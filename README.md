@@ -1,3 +1,5 @@
 # manishachauhan
-this is my first git respository
-author name - manisha chauhan
+this is my first git respository 
+<br>
+Author name - manisha chauhan
+
